@@ -1,1 +1,31 @@
 How to install e-EcoLiDAR software?
+
+1. Install Git
+2. Download the program 
+
+a.) Clone the repository with specific branch
+
+````
+git clone https://github.com/eEcoLiDAR/eEcoLiDAR.git -branch development
+````
+
+b.) Update the branch
+
+````
+git pull
+````
+
+c.) Download as zip file without using git
+
+3. Install
+
+Within the command line (using the right pyrthon version) go to this directory and run the following:
+
+````
+pip install .
+```` 
+
+If shapely failed than install it separately:
+conda install -c conda-forge shapely
+
+
