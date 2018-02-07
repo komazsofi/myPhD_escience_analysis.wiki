@@ -1,1 +1,5 @@
 Feature
+
+1.) Height statistics
+2.) Entropy
+3.) Eigenvalues
