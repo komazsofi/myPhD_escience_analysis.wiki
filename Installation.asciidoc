@@ -26,6 +26,8 @@ pip install .
 ```
 
 If shapely failed than install it separately:
+```
 conda install -c conda-forge shapely
+```
 
 
