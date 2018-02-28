@@ -6,7 +6,7 @@ How to install e-EcoLiDAR software?
 a.) Clone the repository with specific branch
 
 ```
-git clone https://github.com/eEcoLiDAR/eEcoLiDAR.git -branch development
+git clone https://github.com/eEcoLiDAR/eEcoLiDAR.git -b development
 ```
 
 b.) Update the branch
